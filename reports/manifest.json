@@ -3,7 +3,7 @@
     "AI-Combined": {
       "output": "rules/AI-Combined.list",
       "rules": 545,
-      "sha256": "49f577800b0530f69724bac19dc0b4096e53929d42fc1ce981d6ef142d13041b",
+      "sha256": "0a4feb4a3d3284687da7e5a3476f1fc9c917c15dba0d2650f1b3977ec6fec28b",
       "sources": [
         {
           "name": "MetaCubeX overseas AI",
@@ -15,9 +15,9 @@
         {
           "name": "models.dev explicit API hosts",
           "source": "https://codeload.github.com/anomalyco/models.dev/tar.gz/refs/heads/dev",
-          "parsed": 265,
-          "added": 259,
-          "rules_sha256": "0de809e89a3793e26099197981237fd4374f7aefc77830cd58148ab3c68550b9",
+          "parsed": 261,
+          "added": 255,
+          "rules_sha256": "8e52456b903734b42642a22e521d6db6c6ecfbc2970ddc223740866d179fd122",
           "skipped": {
             "aihubmix": "SDK default; no explicit API URL",
             "alibaba-cn": "excluded provider",
@@ -95,7 +95,7 @@
           "name": "KeLee local AI snapshot (2026-10-28)",
           "source": "snapshots/KeLee-AI-20261028.list",
           "parsed": 245,
-          "added": 64,
+          "added": 68,
           "rules_sha256": "9069e4a7fbd4fe0ec3bba143446097a30f3c9143d5cb62dbf3071f778713b742"
         },
         {

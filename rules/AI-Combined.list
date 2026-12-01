@@ -230,7 +230,6 @@ DOMAIN,adzukiai.com
 DOMAIN,agentrouter.org
 DOMAIN,apihub.agnes-ai.com
 DOMAIN,api.ai-router.dev
-DOMAIN,api.ai21.com
 DOMAIN,api.aiand.com
 DOMAIN,aigrow.gg
 DOMAIN,api.aimlapi.com
@@ -264,7 +263,6 @@ DOMAIN,api.cheapaimodel.ai
 DOMAIN,api.cheapest-token.com
 DOMAIN,cheapllm.shop
 DOMAIN,llm.chutes.ai
-DOMAIN,api.clarifai.com
 DOMAIN,api.claudin.io
 DOMAIN,api.cline.bot
 DOMAIN,api.cloudcode.one
@@ -318,7 +316,7 @@ DOMAIN,api.inco.ai
 DOMAIN,infer.flow7.org
 DOMAIN,api.inferall.ai
 DOMAIN,gateway.inference.coop
-DOMAIN,inference.net
+DOMAIN,api.inference.net
 DOMAIN,api.inferenceapis.com
 DOMAIN,api.inferris.ai
 DOMAIN,api.infersia.com
@@ -326,7 +324,6 @@ DOMAIN,model.inferx.net
 DOMAIN,api.intelligence.io.solutions
 DOMAIN,api.isoquant.ai
 DOMAIN,api.iteracompute.com
-DOMAIN,jadai.freesrv.com
 DOMAIN,api.jalapeno-cloud.ai
 DOMAIN,api.jiekou.ai
 DOMAIN,gate.joingonka.ai
@@ -344,7 +341,6 @@ DOMAIN,api.kunavo.com
 DOMAIN,router.inference.ai.exchange
 DOMAIN,api.lithosai.cloud
 DOMAIN,api.llmgateway.io
-DOMAIN,api.llmtech.eu
 DOMAIN,llmtr.com
 DOMAIN,api.logits.com
 DOMAIN,api.lowrouter.ai
@@ -532,11 +528,15 @@ DOMAIN,api.zed.dev
 DOMAIN,zed-us-east-1-zed-production.c15t.dev
 DOMAIN,cloud.zed.dev
 DOMAIN-SUFFIX,agnes-ai.com
+DOMAIN,api.ai21.com
 DOMAIN,developer.amd.com.cn
+DOMAIN,api.clarifai.com
 DOMAIN,crof.ai
 DOMAIN-SUFFIX,fireworks.ai
+DOMAIN,inference.net
 DOMAIN,api.getlilac.com
 DOMAIN,api.llama.com
+DOMAIN,api.llmtech.eu
 DOMAIN,api.longcat.chat
 DOMAIN,imagine.meta.com
 DOMAIN,api.pioneer.ai
