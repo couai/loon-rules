@@ -1,6 +1,6 @@
 # AI-Combined — generated; edit sources.json or overrides instead.
 # Sources and attribution: https://github.com/couai/loon-rules/blob/main/NOTICE.md
-# Rules: 558
+# Rules: 560
 DOMAIN,ai.google.dev
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
@@ -306,6 +306,7 @@ DOMAIN,app.frogbot.ai
 DOMAIN,gisoo.pro
 DOMAIN,api.githubcopilot.com
 DOMAIN,api.gmi-serving.com
+DOMAIN,api.vachana.ai
 DOMAIN,model.graphn.ai
 DOMAIN,api.greenpt.ai
 DOMAIN,ai-gateway.helicone.ai
@@ -426,6 +427,7 @@ DOMAIN,api.sakana.ai
 DOMAIN,api.sambanova.ai
 DOMAIN,api.sandbase.ai
 DOMAIN,api.sarvam.ai
+DOMAIN,api.saygm.com
 DOMAIN,api.scaleway.ai
 DOMAIN,api.scx.ai
 DOMAIN,api.siliconflow.com

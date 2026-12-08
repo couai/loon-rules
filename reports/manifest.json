@@ -2,8 +2,8 @@
   "collections": {
     "AI-Combined": {
       "output": "rules/AI-Combined.list",
-      "rules": 558,
-      "sha256": "f35174f92c008faf8545efa909397972484842ae5d43b56ba47f6623ffe9c967",
+      "rules": 560,
+      "sha256": "e60809a028ad5e8f12ff1fcce79402b926f35e4a7fb27a9984b0fd37bba750b0",
       "sources": [
         {
           "name": "MetaCubeX overseas AI",
@@ -15,9 +15,9 @@
         {
           "name": "models.dev explicit API hosts",
           "source": "https://codeload.github.com/anomalyco/models.dev/tar.gz/refs/heads/dev",
-          "parsed": 265,
-          "added": 259,
-          "rules_sha256": "e0068e1afd5f0345634c601d25501d5f69920b28859ec76508f2e22936c520d7",
+          "parsed": 267,
+          "added": 261,
+          "rules_sha256": "566a0c80b8af9dc798c9d87b6820188ab99c87cc076b56efc29d832cf64ffacf",
           "skipped": {
             "aihubmix": "SDK default; no explicit API URL",
             "alibaba-cn": "excluded provider",
