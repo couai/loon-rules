@@ -2,22 +2,22 @@
   "collections": {
     "AI-Combined": {
       "output": "rules/AI-Combined.list",
-      "rules": 562,
-      "sha256": "a5211d95931fe9722db2b517434c40d012ee741dd069d056e6c804857ba8f751",
+      "rules": 563,
+      "sha256": "9b041134f9428566187bad28b9e8054324510695733fe814b64416784650d00b",
       "sources": [
         {
           "name": "MetaCubeX overseas AI",
           "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
           "parsed": 229,
           "added": 229,
-          "rules_sha256": "c83f195ba075ba1c226a3a4117fa061a46ce9041275d2ac540a5ed4cfea4697b"
+          "rules_sha256": "3b53f18fce957c050c3f2917f71386e11c51e5f18a0bdc0f991a0b429ac6c56c"
         },
         {
           "name": "models.dev explicit API hosts",
           "source": "https://codeload.github.com/anomalyco/models.dev/tar.gz/refs/heads/dev",
-          "parsed": 267,
-          "added": 261,
-          "rules_sha256": "566a0c80b8af9dc798c9d87b6820188ab99c87cc076b56efc29d832cf64ffacf",
+          "parsed": 268,
+          "added": 262,
+          "rules_sha256": "8f407529ead8bc827a7e5edef36219670fbea6e9cd021601731bef572c8abf0d",
           "skipped": {
             "aihubmix": "SDK default; no explicit API URL",
             "alibaba-cn": "excluded provider",
