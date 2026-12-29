@@ -2,15 +2,15 @@
   "collections": {
     "AI-Combined": {
       "output": "rules/AI-Combined.list",
-      "rules": 579,
-      "sha256": "ef223a45b6c9748625fafa3a08c0f30b1ae24f7d9c527e318758925f6f7a85ac",
+      "rules": 581,
+      "sha256": "55aa0c85db0b8b30af86c6aeacd956106107e336bab524dfde9658912e6aa479",
       "sources": [
         {
           "name": "MetaCubeX overseas AI",
           "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
-          "parsed": 253,
-          "added": 253,
-          "rules_sha256": "d82003bbf5121761b84ee8e36d1cbd0f09a059b01de9fbeb20cbfe1613bbf452"
+          "parsed": 255,
+          "added": 255,
+          "rules_sha256": "cf10dffb1e88ee9c2cdab59009ce7ce859eb52a8f6dba81ab367a9b0751dd808"
         },
         {
           "name": "models.dev explicit API hosts",
