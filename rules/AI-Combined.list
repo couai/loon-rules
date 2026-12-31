@@ -1,6 +1,6 @@
 # AI-Combined — generated; edit sources.json or overrides instead.
 # Sources and attribution: https://github.com/couai/loon-rules/blob/main/NOTICE.md
-# Rules: 582
+# Rules: 583
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.google.dev
@@ -198,6 +198,7 @@ DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com
